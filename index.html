@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فرص ليبيا - فرصتك تبدأ من هنا</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Cairo', 'sans-serif'] },
+                    colors: { primary: '#2563EB', primaryDark: '#1D4ED8', darkText: '#1E293B', lightBg: '#F8FAFC' }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-lightBg text-darkText font-sans min-h-screen flex flex-col justify-between">
+    <div>
+        <header class="bg-white/90 backdrop-blur-md shadow-sm sticky top-0 z-50">
+            <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+                <span class="text-2xl font-extrabold text-primary">فرص ليبيا</span>
+                <div class="flex items-center space-x-4 space-x-reverse">
+                    <a href="jobs.html" class="text-darkText hover:text-primary font-semibold transition">الوظائف</a>
+                    <a href="profile.html" class="text-darkText hover:text-primary font-semibold transition">الملف المهني</a>
+                    <a href="#register" class="bg-primary hover:bg-primaryDark text-white px-4 py-2 rounded-xl font-semibold transition shadow-sm">حساب جديد</a>
+                </div>
+            </div>
+        </header>
+
+        <section class="bg-gradient-to-br from-blue-600 via-blue-700 to-indigo-900 py-20 px-4 text-center text-white">
+            <div class="max-w-4xl mx-auto">
+                <h1 class="text-4xl md:text-6xl font-extrabold mb-6 tracking-tight">فرصتك تبدأ من هنا</h1>
+                <p class="text-lg md:text-xl text-blue-100 mb-10 font-medium max-w-2xl mx-auto">اربط مهاراتك بفرص العمل الحقيقية في الشركات والمحلات في جميع المدن الليبية.</p>
+                <div class="bg-white p-4 rounded-2xl shadow-2xl grid grid-cols-1 md:grid-cols-3 gap-4 text-darkText">
+                    <div>
+                        <select class="w-full p-3.5 border border-gray-200 rounded-xl focus:outline-none focus:border-primary font-medium">
+                            <option>اختر المدينة...</option>
+                            <option>طرابلس</option>
+                            <option>بنغازي</option>
+                            <option>مصراتة</option>
+                        </select>
+                    </div>
+                    <div>
+                        <select class="w-full p-3.5 border border-gray-200 rounded-xl focus:outline-none focus:border-primary font-medium">
+                            <option>اختر التخصص</option>
+                            <option>تقنية وبرمجيات</option>
+                            <option>مبيعات وكاشير</option>
+                        </select>
+                    </div>
+                    <div>
+                        <a href="jobs.html" class="block w-full bg-primary hover:bg-primaryDark text-white p-3.5 rounded-xl font-bold transition text-center shadow-md">ابحث عن وظيفة</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- تذييل الصفحة الموحد -->
+    <footer class="bg-gray-900 text-white py-8 px-4 text-center mt-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto flex flex-col items-center justify-center space-y-4">
+            <div class="flex space-x-4 space-x-reverse">
+                <a href="https://www.facebook.com/profile.php?id=61578849070778&mibextid=wwXIfr" target="_blank" class="w-10 h-10 border border-gray-600 rounded-full flex items-center justify-center hover:bg-primary hover:border-primary transition text-white">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                </a>
+            </div>
+            <p class="text-gray-300 font-semibold text-base">جميع الحقوق محفوظة © 2026 Ahmed Hamed Abied</p>
+            <p class="text-primary font-bold text-sm tracking-wider">مســار+ (طرابلس)</p>
+        </div>
+    </footer>
+</body>
+</html>

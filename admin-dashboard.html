@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة الإدارة العليا - فرص ليبيا</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#10B981',
+                        primaryDark: '#059669',
+                        darkText: '#1F2937',
+                        lightBg: '#F9FAFB'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-lightBg text-darkText font-sans">
+
+    <!-- شريط التنقل العلوي -->
+    <header class="bg-darkText text-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+            <span class="text-2xl font-bold text-primary">فرص ليبيا <span class="text-xs bg-emerald-900 text-emerald-300 px-2 py-1 rounded-md">لوحة الإدارة</span></span>
+            <div class="flex items-center space-x-4 space-x-reverse">
+                <a href="index.html" class="text-gray-300 hover:text-white font-medium text-sm">الرئيسية</a>
+                <a href="jobs.html" class="text-gray-300 hover:text-white font-medium text-sm">تصفح الوظائف</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="max-w-6xl mx-auto px-4 py-10">
+        
+        <div class="mb-8">
+            <h1 class="text-2xl font-extrabold text-darkText">لوحة التحكم والتحكم العام</h1>
+            <p class="text-gray-500 text-sm mt-1">مراجعة الشركات، إدارة الوظائف، والتحكم في إعلانات المنصة</p>
+        </div>
+
+        <!-- إحصائيات عامة للمنصة -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+            <div class="bg-white p-5 rounded-2xl shadow-sm border border-gray-100">
+                <p class="text-gray-500 text-xs font-medium">إجمالي المستخدمين</p>
+                <h3 class="text-2xl font-extrabold text-primary mt-1">13,650</h3>
+            </div>
+            <div class="bg-white p-5 rounded-2xl shadow-sm border border-gray-100">
+                <p class="text-gray-500 text-xs font-medium">الشركات والمحلات</p>
+                <h3 class="text-2xl font-extrabold text-primary mt-1">1,250</h3>
+            </div>
+            <div class="bg-white p-5 rounded-2xl shadow-sm border border-gray-100">
+                <p class="text-gray-500 text-xs font-medium">الوظائف النشطة</p>
+                <h3 class="text-2xl font-extrabold text-primary mt-1">450</h3>
+            </div>
+            <div class="bg-white p-5 rounded-2xl shadow-sm border border-gray-100">
+                <p class="text-gray-500 text-xs font-medium">البلاغات المعلقة</p>
+                <h3 class="text-2xl font-extrabold text-red-500 mt-1">2</h3>
+            </div>
+        </div>
+
+        <!-- جدول مراجعة الشركات الجديدة والتوثيق -->
+        <div class="bg-white rounded-2xl shadow-md p-6 mb-8">
+            <h2 class="text-lg font-bold text-darkText mb-4">الشركات والأنشطة التجارية بانتظار التوثيق</h2>
+            <div class="overflow-x-auto">
+                <table class="w-full text-right border-collapse">
+                    <thead>
+                        <tr class="border-b border-gray-100 text-gray-500 text-sm">
+                            <th class="py-3 px-4">اسم الشركة / المحل</th>
+                            <th class="py-3 px-4">النشاط</th>
+                            <th class="py-3 px-4">المدينة</th>
+                            <th class="py-3 px-4">الإجراء</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-sm divide-y divide-gray-50">
+                        <tr>
+                            <td class="py-3 px-4 font-bold">شركة النخبة للبرمجيات</td>
+                            <td class="py-3 px-4 text-gray-600">تقنية وبرمجيات</td>
+                            <td class="py-3 px-4 text-gray-600">طرابلس</td>
+                            <td class="py-3 px-4 flex gap-2">
+                                <button class="bg-primary hover:bg-primaryDark text-white px-3 py-1.5 rounded-lg text-xs font-bold transition">توثيق</button>
+                                <button class="bg-red-50 hover:bg-red-100 text-red-600 px-3 py-1.5 rounded-lg text-xs font-bold transition">رفض</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="py-3 px-4 font-bold">مقهى الأفق الحديث</td>
+                            <td class="py-3 px-4 text-gray-600">مقاهي ومطاعم</td>
+                            <td class="py-3 px-4 text-gray-600">بنغازي</td>
+                            <td class="py-3 px-4 flex gap-2">
+                                <button class="bg-primary hover:bg-primaryDark text-white px-3 py-1.5 rounded-lg text-xs font-bold transition">توثيق</button>
+                                <button class="bg-red-50 hover:bg-red-100 text-red-600 px-3 py-1.5 rounded-lg text-xs font-bold transition">رفض</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- قسم البلاغات وإدارة المحتوى -->
+        <div class="bg-white rounded-2xl shadow-md p-6">
+            <h2 class="text-lg font-bold text-darkText mb-4">البلاغات الواردة على الوظائف</h2>
+            <div class="space-y-3">
+                <div class="p-4 border border-red-100 bg-red-50/50 rounded-xl flex justify-between items-center">
+                    <div>
+                        <h4 class="font-bold text-darkText text-sm">إعلان وظيفة وهمية رقم #402</h4>
+                        <p class="text-xs text-gray-500 mt-0.5">سبب البلاغ: معلومات الاتصال غير صحيحة أو مضللة</p>
+                    </div>
+                    <div class="flex gap-2">
+                        <button class="bg-red-600 hover:bg-red-700 text-white px-3 py-1.5 rounded-lg text-xs font-bold transition">حذف الإعلان</button>
+                        <button class="bg-white border border-gray-300 text-darkText px-3 py-1.5 rounded-lg text-xs font-bold transition">تجاهل</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+</body>
+</html>
